@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:8000/api/notes';
+const API_URL = 'https://keeper-app-du2z.onrender.com';
 
 type Note = {
   id: number;
